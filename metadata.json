@@ -1,0 +1,6 @@
+{
+  "name": "SkillUp Hub",
+  "description": "A comprehensive e-learning platform with role-based access for students and instructors, course track & syllabus CRUD, quiz assessment builders, interactive test taker reports, Excel/PDF report exports, and Excel bulk user enrollment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
